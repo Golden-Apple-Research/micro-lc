@@ -48,7 +48,7 @@
     "@web/dev-server-import-maps": "^0.2.0",
     "@web/dev-server-rollup": "^0.6.1",
     "esbuild": "^0.20.1",
-    "glob": "^10.3.10",
+    "glob": "^14.0.6",
     "jsdom": "^22.1.0",
     "jszip": "^3.10.1",
     "prop-types": "^15.8.1",
